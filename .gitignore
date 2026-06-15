@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+medicalenv/
+medicalenv311/
+venv/
+
+chroma_db/
+uploaded_reports/
+extracted_text/
+parsed_reports/
+
+.vscode/
+
+*.log
